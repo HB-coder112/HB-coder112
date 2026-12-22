@@ -46,6 +46,17 @@
 * **MERN Stack:** MongoDB, Express.js, React, Node.js
 
 ---
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HB-coder112&show_icons=true&theme=tokyonight&hide_rank=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=HB-coder112&theme=tokyonight)
+
+</div>
+
+---
 
 ## 📫 Connect with Me
 
