@@ -36,7 +36,7 @@
 |---|---|---|
 | 🗺️ **[Smart Travel Planner](https://github.com/HB-coder112/Smart_Travel_Planner)** | A DSA project that uses graphs, trees, and Dijkstra's algorithm to help plan travel routes. | C++ |
 | 📚 **[Library Management System](repository-link)** | An OOP final project, built with a partner, with a graphical interface and CSV file storage. | Java, JavaFX |
-| 🎮 **[Hangman](repository-link)** | A word guessing game. | C++ |
+| 🎮 **[Hangman](https://github.com/HB-coder112/Hangman_Game)** | A word guessing game. | C++ |
 
 ---
 
